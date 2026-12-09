@@ -1,1 +1,1 @@
-print("hello world MOO"
+print("hello world")
